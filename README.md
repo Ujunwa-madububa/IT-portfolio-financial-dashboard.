@@ -2,7 +2,7 @@
 
 ## Project overview
 
-As Head of Projects & Account Management at Partner Mobile, I led delivery of a $250M fiber-to-the-home (FTTH) deployment across 37 U.S. states. I coordinated four vendors and a cross-functional team of 20–30 people, managing rollout milestones, dependencies, and resource coordination. The deployment finished two months ahead of schedule.
+As Head of Projects & Account Management at Partner Mobile, I led delivery of a $250M fiber-to-the-home (FTTH) deployment across 37 states. I coordinated four vendors and a cross-functional team of 20–30 people, managing rollout milestones, dependencies, and resource coordination. The deployment finished two months ahead of schedule.
 
 ## Power BI dashboard
 
