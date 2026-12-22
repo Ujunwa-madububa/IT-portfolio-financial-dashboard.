@@ -18,3 +18,31 @@ The $250M figure is the value of the deployment. It does not represent spending 
 - [ ] Prepare a dataset suitable for public sharing
 - [ ] Build and validate the Power BI measures
 - [ ] Add a dashboard screenshot and reproduction steps
+
+
+# $250M FTTH Project Financial Dashboard
+
+![Power BI dashboard](dashboard.png)
+
+## Overview
+
+A Power BI case study based on my fiber-to-the-home project delivery experience. The report presents project cost performance, schedule performance, and estimated cost allocation across eight workstreams.
+
+## Reported Project Outcomes
+
+- Project budget: $250M
+- Final spend: $225M
+- Favorable budget variance: $25M (10%)
+- Actual completion: January 2022
+- Planned completion: February 2022
+
+## Skills Demonstrated
+
+- Project financial reporting and cost control
+- Budget variance analysis
+- Schedule performance monitoring
+- Power BI data modeling and visualization
+
+## Data Note
+
+Project-level results are reported from my experience. Detailed workstream costs are planning estimates and have not been reconciled to final spending. No confidential internal records are included.
